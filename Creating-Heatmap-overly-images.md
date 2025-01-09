@@ -1,9 +1,9 @@
-**### Prerequisites**
+# **Prerequisites**
 
 * The game you want to make overlay images for :)
 * A gfx program, ie photoshop or gimp.
 
-**### Creating**
+# ** Creating**
 
 * Create a script eg heatmap.cfg, and put it in your cfg folder of your client (differs from game to game)
 * put in the following commands:
@@ -30,7 +30,7 @@
 
 `mat_hdr_level 0`
 
-# Start up your game with startup parameter
+# **Start up your game with startup parameter**
 
 `-console +map <map you are going to make heatmap for> +exec heatmap.cfg`
 * Set ingame resolution to 1280x1024 (don't care about fps)
@@ -47,7 +47,7 @@
 * don't alter anything on the map. give us the url of where to download image and x,y cords from the "Console line"
 * We will then make them "ready" for HLX:CE and add them to the package/svn.
 
-### **Optional Steps**
+# **Optional Steps**
 
 * To create the nice greyscale image with black background to build your heatmap, i will make a short description based of using version 2.6 of Gimp ([http://www.gimp.org](http://www.gimp.org/)).
 
@@ -68,7 +68,7 @@
 * if you have any questions don't hesitate to ask here on forum or on irc (i will be B|afk, BoNzO|something or similar)
 * TY `Zuko for ALOT of maps...
 
-**### Adding Heatmap configuration to the database**
+# **Adding Heatmap configuration to the database**
 
 * How to add a new map configuration into the database
 * Database fields: (fields starting with * can be left out as defaults in DB work)
