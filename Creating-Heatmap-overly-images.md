@@ -97,6 +97,6 @@
 
 # Example map config:
 
-`map     , game, xoffset, yoffset, flipx, flipy, days, brush, scale, font  , thumbw  , thumbh  , cropx1, cropy1, cropx2, cropy2`
+`map, game, xoffset, yoffset, flipx, flipy, days, brush, scale, font, thumbw, thumbh, cropx1, cropy1, cropx2, cropy2`
 
-`de_dust2, css , 5290   , 4259   , 0    , 1    , 30  , small, 6    , 10    , 0.170312, 0.170312, 0     , 0     , 0     , 0`
+`de_dust2, css , 5290 , 4259, 0, 1, 30, small, 6, 10, 0.170312, 0.170312, 0, 0, 0, 0`
