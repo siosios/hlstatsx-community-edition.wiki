@@ -9,15 +9,25 @@
 * put in the following commands:
 
 `sv_cheats 1`
+
 `developer 1`
+
 `cl_drawhud 0`
+
 `hidepanel all //('4' for L4D)`
+
 `hidehud all`
+
 `r_skybox 0`
+
 `fog_override 1`
+
 `noclip 1`
+
 `net_graph 0`
+
 `cl_showfps 0`
+
 `mat_hdr_level 0`
 
 # Start up your game with startup parameter
