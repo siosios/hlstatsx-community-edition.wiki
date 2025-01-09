@@ -54,37 +54,49 @@
 * What's already done will be displayed [in our svn repository](http://code.google.com/p/hlstatsxcommunity/source/browse/#svn/trunk/extras/heatmaps/src) (so you know what maps to create and not)
 
 * i will try to compile as often as i can and will be for public display @ [http://beta.hlxce.com](http://beta.hlxce.com/)
-
 * Hope we all can help to create heatmaps.
-
 * if you have any questions don't hesitate to ask here on forum or on irc (i will be B|afk, BoNzO|something or similar)
-
 * TY `Zuko for ALOT of maps...
 
 **### Adding Heatmap configuration to the database**
 
 * How to add a new map configuration into the database
-
 * Database fields: (fields starting with * can be left out as defaults in DB work)
 
 `map     = map filename.`
+
 `game    = game code (from hlstats_Games).`
+
 `xoffset = x value of map.`
+
 `yoffset = y value of map.`
+
 `flipx   = if xoffset is a negative, remove the negative and set to 1; defaults to 0.`
+
 `flipy   = Apparently does not have an affect (according to bonzo); defaults to 1.`
+
 `*days   = number of days to parse for heatmap.`
+
 `*brush  = defaults to small.`
+
 `scale   = `
+
 `*font   = font size; defaults to 10.`
+
 `*thumbw = defaults to 0.170312.`
+
 `*thumbh = defaults to 0.170312.`
+
 `*cropx1 = defaults to 0.`
+
 `*cropy1 = defaults to 0.`
+
 `*cropx2 = defaults to 0.`
+
 `*cropy2 = defaults to 0.`
 
 # Example map config:
 
 `map     , game, xoffset, yoffset, flipx, flipy, days, brush, scale, font  , thumbw  , thumbh  , cropx1, cropy1, cropx2, cropy2`
+
 `de_dust2, css , 5290   , 4259   , 0    , 1    , 30  , small, 6    , 10    , 0.170312, 0.170312, 0     , 0     , 0     , 0`
